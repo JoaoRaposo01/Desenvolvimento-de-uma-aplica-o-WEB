@@ -1,0 +1,15 @@
+{
+  "name": "desenvolvimento-de-uma-aplica-o-web",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "programa para internet usando node",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "João Pedro Raposo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
